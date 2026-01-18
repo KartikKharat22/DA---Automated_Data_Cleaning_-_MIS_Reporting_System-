@@ -1,4 +1,4 @@
-📊 Project 2: Automated Data Cleaning & MIS Reporting System (Excel)
+📊 Automated Data Cleaning & MIS Reporting System (Excel)
 📌 Project Overview
 This project demonstrates an end-to-end Automated Data Cleaning and MIS (Management Information System) Reporting solution built entirely in Microsoft Excel using Power Query, Pivot Tables, slicers, and formulas.
 The objective of this project is to convert raw transactional data into a structured, automated, and decision-ready MIS report that updates dynamically when new data is refreshed.
